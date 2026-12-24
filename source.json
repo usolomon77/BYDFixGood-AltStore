@@ -16,6 +16,14 @@
       "tintColor": "#1F6FEB",
       "versions": [
         {
+          "version": "1.0.1",
+          "date": "2026-12-24",
+          "localizedDescription": "HTTP 나스(:8887) 접속 ATS 오류 수정 및 새 앱 아이콘 적용",
+          "downloadURL": "https://github.com/usolomon77/BYDFixGood-AltStore/releases/download/v1.0.1/BYDFixGood.ipa",
+          "size": 402977,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.0.0",
           "date": "2026-12-24",
           "localizedDescription": "초기 릴리스 (데모 모드 기본 지원, Tailscale/LAN 나스 :8887 연동)",
