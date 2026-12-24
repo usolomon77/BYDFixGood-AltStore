@@ -4,6 +4,7 @@
   "description": "나스(:8887) 연동 BYD 차량 제어 앱 AltStore 배포 소스입니다. 원본 소스코드는 비공개 저장소에 보관됩니다.",
   "identifier": "com.fixgood.altstore.bydfixgood",
   "sourceURL": "https://raw.githubusercontent.com/usolomon77/BYDFixGood-AltStore/main/source.json",
+  "iconURL": "https://raw.githubusercontent.com/usolomon77/BYDFixGood-AltStore/main/icon.png",
   "apps": [
     {
       "name": "BYDFixGood",
@@ -11,6 +12,7 @@
       "developerName": "FixGood",
       "subtitle": "나스 연동 BYD 스마트 컨트롤",
       "localizedDescription": "나스 서버(:8887)와 통신하는 BYD 차량 제어 iOS 앱입니다. 출차 준비/하차 마무리, 원격 제어, 일시 중지, 주차 위치, 제어 이력을 지원합니다.",
+      "iconURL": "https://raw.githubusercontent.com/usolomon77/BYDFixGood-AltStore/main/icon.png",
       "tintColor": "#1F6FEB",
       "versions": [
         {
