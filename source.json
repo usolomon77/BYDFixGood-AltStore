@@ -1,0 +1,45 @@
+{
+  "name": "BYDFixGood",
+  "subtitle": "BYD 스마트 컨트롤 (픽스굿)",
+  "description": "나스(:8887) 연동 BYD 차량 제어 앱 AltStore 배포 소스입니다. 원본 소스코드는 비공개 저장소에 보관됩니다.",
+  "identifier": "com.fixgood.altstore.bydfixgood",
+  "sourceURL": "https://raw.githubusercontent.com/usolomon77/BYDFixGood-AltStore/main/source.json",
+  "apps": [
+    {
+      "name": "BYDFixGood",
+      "bundleIdentifier": "com.fixgood.BYDFixGood",
+      "developerName": "FixGood",
+      "subtitle": "나스 연동 BYD 스마트 컨트롤",
+      "localizedDescription": "나스 서버(:8887)와 통신하는 BYD 차량 제어 iOS 앱입니다. 출차 준비/하차 마무리, 원격 제어, 일시 중지, 주차 위치, 제어 이력을 지원합니다.",
+      "tintColor": "#1F6FEB",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-24",
+          "localizedDescription": "초기 릴리스 (데모 모드 기본 지원, Tailscale/LAN 나스 :8887 연동)",
+          "downloadURL": "https://github.com/usolomon77/BYDFixGood-AltStore/releases/download/v1.0.0/BYDFixGood.ipa",
+          "size": 338881,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "매장 LAN의 나스 서버(:8887)에 연결해 차량 상태를 조회하고 제어합니다.",
+          "NSBluetoothAlwaysUsageDescription": "향후 차량 근접 자동화 확장을 위해 블루투스 권한 설명을 포함합니다.",
+          "NSLocationWhenInUseUsageDescription": "향후 주차 위치 및 도착/이탈 자동화 확장을 위해 위치 권한 설명을 포함합니다."
+        }
+      }
+    }
+  ],
+  "news": [
+    {
+      "title": "BYDFixGood v1.0.0 출시",
+      "identifier": "bydfixgood-1-0-0",
+      "caption": "AltStore 배포 소스가 열렸습니다. 이후 업데이트는 AltStore에서 바로 반영할 수 있습니다.",
+      "date": "2026-12-24",
+      "tintColor": "#1F6FEB",
+      "notify": false
+    }
+  ]
+}
